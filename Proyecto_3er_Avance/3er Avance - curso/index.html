@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- ====================================================================
+         Capilla María Maestra de la Reconciliación — Covima, La Molina
+         Proyecto: 1er Avance — Marcos de Desarrollo Web (UTP 2026-I)
+         Tecnologías: HTML5 + CSS3 + JavaScript + Bootstrap 5.3
+    ===================================================================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sitio web oficial de la Capilla María Maestra de Reconciliación, ubicada en Urb. Covima, La Molina, Lima. Horarios de misa, sacramentos, actividades y contacto.">
+    <meta name="author" content="Grupo UTP — Marcos de Desarrollo Web">
+
+    <title>Capilla María Maestra de la Reconciliación — Covima, La Molina</title>
+
+    <!-- ===== Bootstrap 5.3 CSS (CDN) ===== -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- ===== Bootstrap Icons ===== -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- ===== Google Fonts: Inter + Playfair Display ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+          rel="stylesheet">
+
+    <!-- ===== Estilos personalizados ===== -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ================================================================
+         HEADER — Barra de navegación principal
+    ================================================================= -->
+    <header id="inicio">
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+            <div class="container">
+
+                <!-- Logotipo / Marca -->
+                <a class="navbar-brand d-flex align-items-center" href="#inicio">
+                    <i class="bi bi-cross fs-3 me-2"></i>
+                    <span class="brand-text">Capilla María Maestra de la Reconciliación</span>
+                </a>
+
+                <!-- Botón hamburguesa (móvil) -->
+                <button class="navbar-toggler border-0"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarContent"
+                        aria-controls="navbarContent"
+                        aria-expanded="false"
+                        aria-label="Abrir menú de navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menú de navegación -->
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#nosotros">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#horarios">Horarios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#sacramentos">Sacramentos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#galeria">Galería</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- ================================================================
+         SECCIÓN 1 — Hero / Banner principal
+    ================================================================= -->
+    <section id="hero" class="hero-section d-flex align-items-center">
+        <div class="hero-overlay"></div>
+        <div class="container position-relative z-1">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8 col-md-10 col-12">
+                    <span class="hero-badge mb-3">
+                        <i class="bi bi-geo-alt-fill me-1"></i>Urb. Covima, La Molina
+                    </span>
+                    <h1 class="hero-title">
+                        Capilla María Maestra<br>
+                        <span class="hero-subtitle-text">de la Reconciliación</span>
+                    </h1>
+                    <p class="hero-description mt-3">
+                        Un espacio de fe, esperanza y comunidad al servicio de los
+                        vecinos de Covima y La Molina desde hace más de 30 años.
+                    </p>
+                    <div class="hero-buttons mt-4">
+                        <a href="#horarios" class="btn btn-primary-custom btn-lg me-2">
+                            <i class="bi bi-clock me-1"></i>Ver Horarios
+                        </a>
+                        <a href="#contacto" class="btn btn-outline-custom btn-lg">
+                            <i class="bi bi-envelope me-1"></i>Contáctanos
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         SECCIÓN 2 — Sobre Nosotros
+    ================================================================= -->
+    <section id="nosotros" class="section-padding">
+        <div class="container">
+
+            <!-- Encabezado de sección -->
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <span class="section-tag">Conócenos</span>
+                    <h2 class="section-title">Nuestra Historia y Misión</h2>
+                    <div class="section-divider mx-auto"></div>
+                </div>
+            </div>
+
+            <!-- Contenido: texto + imagen -->
+            <div class="row align-items-center g-5">
+
+                <!-- Columna de imagen -->
+                <div class="col-lg-6 col-md-6 col-12">
+                    <div class="about-image-wrapper">
+                        <img src="img/capilla-hero.png?v=2"
+                             alt="Fachada de la Capilla María Maestra de Reconciliación en Covima, La Molina"
+                             class="img-fluid rounded-4 shadow-lg"
+                             loading="lazy">
+                        <div class="about-image-badge">
+                            <span class="fw-bold fs-3">+30</span>
+                            <span class="small">años de fe</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna de texto -->
+                <div class="col-lg-6 col-md-6 col-12">
+                    <h3 class="mb-3">Un Hogar Espiritual en La Molina</h3>
+                    <p>
+                        La <strong>Capilla María Maestra de la Reconciliación</strong> se encuentra
+                        ubicada en la esquina de la <em>Avenida Los Constructores</em> con el
+                        <em>Jirón Cueto Fernandini</em>, en la Urbanización Covima, distrito de
+                        La Molina, Lima.
+                    </p>
+                    <p>
+                        Desde su fundación, la capilla ha sido un punto de encuentro para la
+                        comunidad católica del sector, ofreciendo celebraciones eucarísticas,
+                        sacramentos y actividades pastorales que fortalecen la vida espiritual
+                        de cientos de familias.
+                    </p>
+
+                    <!-- Lista de valores -->
+                    <h4 class="mt-4 mb-3">Nuestros Pilares</h4>
+                    <ul class="pilares-list">
+                        <li>
+                            <i class="bi bi-heart-fill"></i>
+                            <strong>Caridad:</strong> Servicio al prójimo y apoyo a los más necesitados.
+                        </li>
+                        <li>
+                            <i class="bi bi-book-fill"></i>
+                            <strong>Evangelización:</strong> Formación en la fe y catequesis para todas las edades.
+                        </li>
+                        <li>
+                            <i class="bi bi-people-fill"></i>
+                            <strong>Comunidad:</strong> Integración y fraternidad entre los feligreses.
+                        </li>
+                        <li>
+                            <i class="bi bi-brightness-high-fill"></i>
+                            <strong>Esperanza:</strong> Iluminar la vida con la palabra de Dios.
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         SECCIÓN 3 — Horarios de Misa y Actividades (TABLA OBLIGATORIA)
+    ================================================================= -->
+    <section id="horarios" class="section-padding bg-section-alt">
+        <div class="container">
+
+            <!-- Encabezado de sección -->
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <span class="section-tag">Planifica tu visita</span>
+                    <h2 class="section-title">Horarios de Misa y Actividades</h2>
+                    <div class="section-divider mx-auto"></div>
+                    <p class="section-subtitle mt-3">
+                        Consulta nuestros horarios actualizados para las celebraciones
+                        eucarísticas y actividades parroquiales.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Tabla principal de horarios -->
+                <div class="col-lg-8 col-md-12">
+                    <div class="table-card">
+                        <h5 class="table-card-title">
+                            <i class="bi bi-calendar-week me-2"></i>Horario Semanal
+                        </h5>
+                        <div class="table-responsive">
+                            <table class="table table-custom" id="tablaHorarios">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Día</th>
+                                        <th scope="col">Actividad</th>
+                                        <th scope="col">Horario</th>
+                                        <th scope="col">Ubicación</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><span class="day-badge">Lunes</span></td>
+                                        <td>Santa Misa</td>
+                                        <td>5:00 p.m.</td>
+                                        <td>Nave principal</td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="day-badge">Martes</span></td>
+                                        <td>Santa Misa</td>
+                                        <td>5:00 p.m.</td>
+                                        <td>Nave principal</td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="day-badge">Miércoles</span></td>
+                                        <td>Santa Misa</td>
+                                        <td>5:00 p.m.</td>
+                                        <td>Nave principal</td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="day-badge">Jueves</span></td>
+                                        <td>Santa Misa</td>
+                                        <td>5:00 p.m.</td>
+                                        <td>Nave principal</td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="day-badge">Jueves</span></td>
+                                        <td>Confesiones</td>
+                                        <td>4:00 p.m.</td>
+                                        <td>Confesionario</td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="day-badge">Jueves</span></td>
+                                        <td>Exposición del Santísimo</td>
+                                        <td>Antes de la Misa</td>
+                                        <td>Altar mayor</td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="day-badge">Viernes</span></td>
+                                        <td>Santa Misa</td>
+                                        <td>5:00 p.m.</td>
+                                        <td>Nave principal</td>
+                                    </tr>
+                                    <tr>
+                                        <td><span class="day-badge">Sábado</span></td>
+                                        <td>Santa Misa</td>
+                                        <td>5:00 p.m.</td>
+                                        <td>Nave principal</td>
+                                    </tr>
+                                    <tr class="table-highlight">
+                                        <td><span class="day-badge domingo">Domingo</span></td>
+                                        <td>Santa Misa (1ra)</td>
+                                        <td>10:00 a.m.</td>
+                                        <td>Nave principal</td>
+                                    </tr>
+                                    <tr class="table-highlight">
+                                        <td><span class="day-badge domingo">Domingo</span></td>
+                                        <td>Santa Misa (2da)</td>
+                                        <td>5:00 p.m.</td>
+                                        <td>Nave principal</td>
+                                    </tr>
+                                    <tr class="table-highlight">
+                                        <td><span class="day-badge domingo">Domingo</span></td>
+                                        <td>Confesiones</td>
+                                        <td>9:00 a.m. (antes y durante la Misa)</td>
+                                        <td>Confesionario</td>
+                                    </tr>
+                                    <tr class="table-highlight">
+                                        <td><span class="day-badge domingo">Domingo</span></td>
+                                        <td>Primera Comunión</td>
+                                        <td>9:00 a.m. – 12:00 p.m.</td>
+                                        <td>Salón parroquial</td>
+                                    </tr>
+                                    <tr class="table-highlight">
+                                        <td><span class="day-badge domingo">Domingo</span></td>
+                                        <td>Catequesis Confirmación</td>
+                                        <td>3:00 p.m. – 5:00 p.m.</td>
+                                        <td>Salón parroquial</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjetas laterales de información rápida -->
+                <div class="col-lg-4 col-md-12">
+                    <div class="info-card mb-4">
+                        <div class="info-card-icon">
+                            <i class="bi bi-telephone-fill"></i>
+                        </div>
+                        <h5>Contacto Rápido</h5>
+                        <p class="mb-1">
+                            <i class="bi bi-phone me-1"></i>
+                            <a href="tel:+51944944008">944 944 008</a>
+                        </p>
+                        <p>
+                            <i class="bi bi-phone me-1"></i>
+                            <a href="tel:+51993187405">993 187 405</a>
+                        </p>
+                    </div>
+
+                    <div class="info-card mb-4">
+                        <div class="info-card-icon">
+                            <i class="bi bi-geo-alt-fill"></i>
+                        </div>
+                        <h5>Dirección</h5>
+                        <p>
+                            Av. Los Constructores esq. Jr. Cueto Fernandini,
+                            Urb. Covima, La Molina, Lima
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-icon">
+                            <i class="bi bi-info-circle-fill"></i>
+                        </div>
+                        <h5>Nota Importante</h5>
+                        <p class="mb-0">
+                            Los horarios pueden variarse en fechas especiales
+                            (Semana Santa, Navidad, fiestas patronales).
+                            Confirme llamando a la oficina parroquial.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         SECCIÓN 4 — Sacramentos
+    ================================================================= -->
+    <section id="sacramentos" class="section-padding">
+        <div class="container">
+
+            <!-- Encabezado de sección -->
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <span class="section-tag">Vida Sacramental</span>
+                    <h2 class="section-title">Nuestros Sacramentos</h2>
+                    <div class="section-divider mx-auto"></div>
+                    <p class="section-subtitle mt-3">
+                        Acompañamos a nuestra comunidad en cada etapa de su vida espiritual
+                        a través de los sacramentos de la Iglesia Católica.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Tarjetas de sacramentos -->
+            <div class="row g-4">
+
+                <!-- Sacramento 1: Bautismo -->
+                <div class="col-lg-4 col-md-6 col-12">
+                    <article class="sacramento-card">
+                        <div class="sacramento-img-wrapper">
+                            <div class="sacramento-placeholder">
+                                <i class="bi bi-droplet-fill fs-1"></i>
+                                <span>Bautismo</span>
+                            </div>
+                            <div class="sacramento-img-overlay">
+                                <i class="bi bi-droplet-fill"></i>
+                            </div>
+                        </div>
+                        <div class="sacramento-body">
+                            <h4>Bautismo</h4>
+                            <p>
+                                Sacramento de iniciación cristiana que nos incorpora a la
+                                Iglesia y nos libera del pecado original.
+                            </p>
+                            <h6 class="mt-3 mb-2">Requisitos:</h6>
+                            <ol class="sacramento-requisitos">
+                                <li>Partida de nacimiento del niño(a)</li>
+                                <li>DNI de los padres y padrinos</li>
+                                <li>Charla pre-bautismal (obligatoria)</li>
+                                <li>Constancia de matrimonio eclesiástico de los padrinos</li>
+                            </ol>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Sacramento 2: Primera Comunión -->
+                <div class="col-lg-4 col-md-6 col-12">
+                    <article class="sacramento-card">
+                        <div class="sacramento-img-wrapper">
+                            <div class="sacramento-placeholder comunion">
+                                <i class="bi bi-cup-hot-fill fs-1"></i>
+                                <span>Primera Comunión</span>
+                            </div>
+                            <div class="sacramento-img-overlay">
+                                <i class="bi bi-cup-hot-fill"></i>
+                            </div>
+                        </div>
+                        <div class="sacramento-body">
+                            <h4>Primera Comunión</h4>
+                            <p>
+                                Los niños reciben por primera vez el Cuerpo y la Sangre
+                                de Cristo, culminando su preparación catequística.
+                            </p>
+                            <h6 class="mt-3 mb-2">Requisitos:</h6>
+                            <ol class="sacramento-requisitos">
+                                <li>Partida de bautismo del niño(a)</li>
+                                <li>Dos años de catequesis aprobados</li>
+                                <li>DNI del niño(a) y del apoderado</li>
+                                <li>Fotografía tamaño carnet</li>
+                            </ol>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Sacramento 3: Confirmación -->
+                <div class="col-lg-4 col-md-6 col-12">
+                    <article class="sacramento-card">
+                        <div class="sacramento-img-wrapper">
+                            <div class="sacramento-placeholder">
+                                <i class="bi bi-fire fs-1"></i>
+                                <span>Confirmación</span>
+                            </div>
+                            <div class="sacramento-img-overlay">
+                                <i class="bi bi-fire"></i>
+                            </div>
+                        </div>
+                        <div class="sacramento-body">
+                            <h4>Confirmación</h4>
+                            <p>
+                                El joven confirma su fe y recibe la plenitud del
+                                Espíritu Santo, fortaleciéndose como testigo de Cristo.
+                            </p>
+                            <h6 class="mt-3 mb-2">Requisitos:</h6>
+                            <ol class="sacramento-requisitos">
+                                <li>Partida de bautismo y primera comunión</li>
+                                <li>Dos años de catequesis de confirmación</li>
+                                <li>Elegir un padrino/madrina confirmado(a)</li>
+                                <li>Retiro espiritual obligatorio</li>
+                            </ol>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Sacramento 4: Matrimonio -->
+                <div class="col-lg-4 col-md-6 col-12">
+                    <article class="sacramento-card">
+                        <div class="sacramento-img-wrapper">
+                            <div class="sacramento-placeholder matrimonio">
+                                <i class="bi bi-suit-heart-fill fs-1"></i>
+                                <span>Matrimonio</span>
+                            </div>
+                            <div class="sacramento-img-overlay">
+                                <i class="bi bi-suit-heart-fill"></i>
+                            </div>
+                        </div>
+                        <div class="sacramento-body">
+                            <h4>Matrimonio</h4>
+                            <p>
+                                Sacramento que une a los esposos ante Dios en un vínculo
+                                de amor indisoluble y fiel.
+                            </p>
+                            <h6 class="mt-3 mb-2">Requisitos:</h6>
+                            <ul class="sacramento-requisitos">
+                                <li>Partidas de bautismo y confirmación de ambos</li>
+                                <li>Charlas prematrimoniales (6 sesiones)</li>
+                                <li>Expediente matrimonial completo</li>
+                                <li>Reservar fecha con 3 meses de anticipación</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Sacramento 5: Confesión -->
+                <div class="col-lg-4 col-md-6 col-12">
+                    <article class="sacramento-card">
+                        <div class="sacramento-img-wrapper">
+                            <div class="sacramento-placeholder confesion">
+                                <i class="bi bi-chat-heart-fill fs-1"></i>
+                                <span>Confesión</span>
+                            </div>
+                            <div class="sacramento-img-overlay">
+                                <i class="bi bi-chat-heart-fill"></i>
+                            </div>
+                        </div>
+                        <div class="sacramento-body">
+                            <h4>Confesión</h4>
+                            <p>
+                                Sacramento de la reconciliación donde el fiel recibe
+                                el perdón de Dios por medio del sacerdote.
+                            </p>
+                            <h6 class="mt-3 mb-2">Horarios disponibles:</h6>
+                            <ul class="sacramento-requisitos">
+                                <li>Jueves: 4:00 p.m. (antes de la misa)</li>
+                                <li>Domingos: 9:00 a.m. (antes y durante la misa)</li>
+                                <li>Previa cita para confesiones especiales</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Sacramento 6: Unción de los Enfermos -->
+                <div class="col-lg-4 col-md-6 col-12">
+                    <article class="sacramento-card">
+                        <div class="sacramento-img-wrapper">
+                            <div class="sacramento-placeholder uncion">
+                                <i class="bi bi-hand-index-fill fs-1"></i>
+                                <span>Unción</span>
+                            </div>
+                            <div class="sacramento-img-overlay">
+                                <i class="bi bi-hand-index-fill"></i>
+                            </div>
+                        </div>
+                        <div class="sacramento-body">
+                            <h4>Unción de los Enfermos</h4>
+                            <p>
+                                Sacramento que ofrece gracia y consuelo espiritual
+                                a quienes atraviesan enfermedad grave o vejez.
+                            </p>
+                            <h6 class="mt-3 mb-2">Información:</h6>
+                            <ul class="sacramento-requisitos">
+                                <li>Disponible previa coordinación con el párroco</li>
+                                <li>Se realiza en la capilla o a domicilio</li>
+                                <li>Llamar al teléfono parroquial para solicitar</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         SECCIÓN 5 — Galería e Interior (MULTIMEDIA OBLIGATORIA)
+    ================================================================= -->
+    <section id="galeria" class="section-padding bg-section-alt">
+        <div class="container">
+
+            <!-- Encabezado de sección -->
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <span class="section-tag">Galería</span>
+                    <h2 class="section-title">Nuestra Capilla por Dentro</h2>
+                    <div class="section-divider mx-auto"></div>
+                </div>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Imagen interior -->
+                <div class="col-lg-6 col-md-6 col-12">
+                    <div class="galeria-card">
+                        <img src="img/capilla-interior.png?v=2"
+                             alt="Interior de la Capilla María Maestra — altar, bancas y vitrales"
+                             class="img-fluid rounded-4"
+                             loading="lazy">
+                        <div class="galeria-caption">
+                            <h5><i class="bi bi-camera-fill me-2"></i>Interior de la Capilla</h5>
+                            <p>Vista del altar mayor con los vitrales de colores y las bancas de madera.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mapa de ubicación (IFRAME OBLIGATORIO) -->
+                <div class="col-lg-6 col-md-6 col-12">
+                    <div class="galeria-card mapa-card">
+                        <h5 class="mb-3">
+                            <i class="bi bi-pin-map-fill me-2"></i>Ubicación — Google Maps
+                        </h5>
+                        <div class="mapa-wrapper">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.478!2d-76.907!3d-12.077!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c70799998b8b%3A0x7f3b9c1e5e123456!2sCapilla%20Mar%C3%ADa%20Maestra%20de%20la%20Reconciliaci%C3%B3n!5e0!3m2!1ses!2spe!4v1700000000000!5m2!1ses!2spe"
+                                width="100%"
+                                height="350"
+                                style="border: 0; border-radius: 12px;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Mapa de ubicación de la Capilla María Maestra de Reconciliación en Google Maps">
+                            </iframe>
+                        </div>
+                        <p class="mt-3 text-muted small">
+                            <i class="bi bi-geo-alt me-1"></i>
+                            Av. Los Constructores esq. Jr. Cueto Fernandini, Urb. Covima, La Molina
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         SECCIÓN 6 — Formulario de Contacto (FORMULARIO OBLIGATORIO)
+    ================================================================= -->
+    <section id="contacto" class="section-padding">
+        <div class="container">
+
+            <!-- Encabezado de sección -->
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <span class="section-tag">Escríbenos</span>
+                    <h2 class="section-title">Contacto e Inscripción</h2>
+                    <div class="section-divider mx-auto"></div>
+                    <p class="section-subtitle mt-3">
+                        ¿Necesitas información sobre un sacramento, deseas inscribirte en
+                        catequesis o tienes alguna consulta? Llena el formulario y te
+                        responderemos a la brevedad.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-5">
+
+                <!-- Formulario -->
+                <div class="col-lg-7 col-md-12">
+                    <div class="form-card">
+                        <form id="formContacto" novalidate>
+
+                            <!-- Fila 1: Nombres y Apellidos -->
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="inputNombres" class="form-label">
+                                        Nombres <span class="text-danger">*</span>
+                                    </label>
+                                    <input type="text"
+                                           class="form-control"
+                                           id="inputNombres"
+                                           placeholder="Ej. María Elena"
+                                           required>
+                                    <div class="invalid-feedback">
+                                        Por favor, ingresa tus nombres.
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="inputApellidos" class="form-label">
+                                        Apellidos <span class="text-danger">*</span>
+                                    </label>
+                                    <input type="text"
+                                           class="form-control"
+                                           id="inputApellidos"
+                                           placeholder="Ej. Rodríguez Pérez"
+                                           required>
+                                    <div class="invalid-feedback">
+                                        Por favor, ingresa tus apellidos.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Fila 2: Correo y Teléfono -->
+                            <div class="row g-3 mt-1">
+                                <div class="col-md-6">
+                                    <label for="inputCorreo" class="form-label">
+                                        Correo electrónico <span class="text-danger">*</span>
+                                    </label>
+                                    <input type="email"
+                                           class="form-control"
+                                           id="inputCorreo"
+                                           placeholder="correo@ejemplo.com"
+                                           required>
+                                    <div class="invalid-feedback">
+                                        Ingresa un correo válido.
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="inputTelefono" class="form-label">
+                                        Teléfono
+                                    </label>
+                                    <input type="tel"
+                                           class="form-control"
+                                           id="inputTelefono"
+                                           placeholder="Ej. 987 654 321">
+                                </div>
+                            </div>
+
+                            <!-- Fila 3: Motivo de consulta -->
+                            <div class="row g-3 mt-1">
+                                <div class="col-12">
+                                    <label for="selectMotivo" class="form-label">
+                                        Motivo de consulta <span class="text-danger">*</span>
+                                    </label>
+                                    <select class="form-select" id="selectMotivo" required>
+                                        <option value="" selected disabled>Selecciona una opción...</option>
+                                        <option value="bautismo">Inscripción a Bautismo</option>
+                                        <option value="comunion">Inscripción a Primera Comunión</option>
+                                        <option value="confirmacion">Inscripción a Confirmación</option>
+                                        <option value="matrimonio">Consulta sobre Matrimonio</option>
+                                        <option value="catequesis">Inscripción a Catequesis</option>
+                                        <option value="horarios">Consulta de Horarios</option>
+                                        <option value="otro">Otro motivo</option>
+                                    </select>
+                                    <div class="invalid-feedback">
+                                        Selecciona un motivo de consulta.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Fila 4: Mensaje -->
+                            <div class="row g-3 mt-1">
+                                <div class="col-12">
+                                    <label for="textMensaje" class="form-label">
+                                        Mensaje <span class="text-danger">*</span>
+                                    </label>
+                                    <textarea class="form-control"
+                                              id="textMensaje"
+                                              rows="4"
+                                              placeholder="Escribe tu consulta o mensaje aquí..."
+                                              required></textarea>
+                                    <div class="invalid-feedback">
+                                        Por favor, escribe un mensaje.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Checkbox de aceptación -->
+                            <div class="row mt-3">
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input"
+                                               type="checkbox"
+                                               id="checkAcepto"
+                                               required>
+                                        <label class="form-check-label" for="checkAcepto">
+                                            Acepto que mis datos sean utilizados para responder
+                                            mi consulta. <span class="text-danger">*</span>
+                                        </label>
+                                        <div class="invalid-feedback">
+                                            Debes aceptar los términos para enviar el formulario.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botón de envío -->
+                            <div class="row mt-4">
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary-custom btn-lg w-100" id="btnEnviar">
+                                        <i class="bi bi-send-fill me-2"></i>Enviar Mensaje
+                                    </button>
+                                </div>
+                            </div>
+
+                        </form>
+
+                        <!-- Mensaje de éxito (oculto por defecto) -->
+                        <div id="mensajeExito" class="alert alert-success mt-4 d-none" role="alert">
+                            <i class="bi bi-check-circle-fill me-2"></i>
+                            <strong>¡Mensaje enviado!</strong> Nos pondremos en contacto contigo pronto. Dios te bendiga.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Información lateral de contacto -->
+                <div class="col-lg-5 col-md-12">
+
+                    <div class="contacto-info-card mb-4">
+                        <h5><i class="bi bi-clock-fill me-2"></i>Horarios de Atención</h5>
+                        <p>Oficina Parroquial:</p>
+                        <ul>
+                            <li>Martes: 5:00 p.m. – 7:30 p.m.</li>
+                            <li>Sábados: 9:00 a.m. – 12:00 p.m.</li>
+                            <li>Domingos: 9:00 a.m. – 12:00 p.m.</li>
+                        </ul>
+                    </div>
+
+                    <div class="contacto-info-card mb-4">
+                        <h5><i class="bi bi-telephone-fill me-2"></i>Teléfonos</h5>
+                        <p>
+                            <a href="tel:+51944944008" class="contacto-link">
+                                <i class="bi bi-phone me-1"></i>944 944 008
+                            </a>
+                        </p>
+                        <p>
+                            <a href="tel:+51993187405" class="contacto-link">
+                                <i class="bi bi-phone me-1"></i>993 187 405
+                            </a>
+                        </p>
+                    </div>
+
+                    <div class="contacto-info-card">
+                        <h5><i class="bi bi-share-fill me-2"></i>Redes Sociales</h5>
+                        <div class="social-links">
+                            <a href="#" class="social-btn" aria-label="Facebook de la Capilla">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                            <a href="#" class="social-btn" aria-label="Instagram de la Capilla">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                            <a href="#" class="social-btn" aria-label="YouTube de la Capilla">
+                                <i class="bi bi-youtube"></i>
+                            </a>
+                            <a href="#" class="social-btn" aria-label="WhatsApp de la Capilla">
+                                <i class="bi bi-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================================================
+         FOOTER — Pie de página
+    ================================================================= -->
+    <footer id="footer" class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Columna 1: Información -->
+                <div class="col-lg-4 col-md-6 col-12">
+                    <h5 class="footer-brand">
+                        <i class="bi bi-cross me-2"></i>Capilla María Maestra de la Reconciliación
+                    </h5>
+                    <p class="footer-text">
+                        Capilla María Maestra de la Reconciliación, al servicio de la
+                        comunidad de Covima y La Molina. Un lugar de fe, esperanza y caridad.
+                    </p>
+                </div>
+
+                <!-- Columna 2: Enlaces rápidos -->
+                <div class="col-lg-4 col-md-6 col-12">
+                    <h6 class="footer-title">Enlaces Rápidos</h6>
+                    <ul class="footer-links">
+                        <li><a href="#inicio"><i class="bi bi-chevron-right me-1"></i>Inicio</a></li>
+                        <li><a href="#nosotros"><i class="bi bi-chevron-right me-1"></i>Nosotros</a></li>
+                        <li><a href="#horarios"><i class="bi bi-chevron-right me-1"></i>Horarios</a></li>
+                        <li><a href="#sacramentos"><i class="bi bi-chevron-right me-1"></i>Sacramentos</a></li>
+                        <li><a href="#contacto"><i class="bi bi-chevron-right me-1"></i>Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Arquidiócesis -->
+                <div class="col-lg-4 col-md-12 col-12">
+                    <h6 class="footer-title">Pertenecemos a</h6>
+                    <p class="footer-text">
+                        <strong>Parroquia Cristo Reconciliador</strong><br>
+                        Arquidiócesis de Lima<br>
+                        <a href="https://www.arzobispadodelima.org" target="_blank" rel="noopener noreferrer">
+                            www.arzobispadodelima.org
+                        </a>
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Línea divisoria y copyright -->
+            <hr class="footer-divider">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="footer-copyright">
+                        &copy; 2026 Capilla María Maestra de la Reconciliación — Covima, La Molina.
+                        <br class="d-md-none">
+                        Proyecto académico — <strong>UTP</strong> | Marcos de Desarrollo Web.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== Botón "Volver Arriba" ===== -->
+    <button id="btnScrollTop"
+            class="btn-scroll-top"
+            aria-label="Volver al inicio de la página"
+            title="Volver arriba">
+        <i class="bi bi-arrow-up-short"></i>
+    </button>
+
+    <!-- ===== Bootstrap 5.3 JS Bundle (CDN) ===== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- ===== JavaScript personalizado ===== -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments :: head('Sacramentos - Capilla María Maestra')}"></head>
+<body>
+    <header th:replace="~{fragments :: header}"></header>
+
+    <main style="margin-top: 76px;">
+        <!-- ================================================================
+             SECCIÓN 4 — Sacramentos (DISEÑO ORIGINAL 1ER AVANCE)
+        ================================================================= -->
+        <section id="sacramentos" class="section-padding">
+            <div class="container mt-5">
+
+                <!-- Encabezado de sección -->
+                <div class="row justify-content-center mb-5">
+                    <div class="col-lg-8 text-center">
+                        <span class="section-tag">Vida Sacramental</span>
+                        <h2 class="section-title">Nuestros Sacramentos</h2>
+                        <div class="section-divider mx-auto"></div>
+                        <p class="section-subtitle mt-3">
+                            Acompañamos a nuestra comunidad en cada etapa de su vida espiritual
+                            a través de los sacramentos de la Iglesia Católica.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tarjetas de sacramentos -->
+                <div class="row g-4">
+
+                    <!-- Sacramento 1: Bautismo -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <article class="sacramento-card">
+                            <div class="sacramento-img-wrapper">
+                                <div class="sacramento-placeholder">
+                                    <i class="bi bi-droplet-fill fs-1"></i>
+                                    <span>Bautismo</span>
+                                </div>
+                                <div class="sacramento-img-overlay">
+                                    <i class="bi bi-droplet-fill"></i>
+                                </div>
+                            </div>
+                            <div class="sacramento-body">
+                                <h4>Bautismo</h4>
+                                <p>
+                                    Sacramento de iniciación cristiana que nos incorpora a la
+                                    Iglesia y nos libera del pecado original.
+                                </p>
+                                <h6 class="mt-3 mb-2">Requisitos:</h6>
+                                <ol class="sacramento-requisitos">
+                                    <li>Partida de nacimiento del niño(a)</li>
+                                    <li>DNI de los padres y padrinos</li>
+                                    <li>Charla pre-bautismal (obligatoria)</li>
+                                    <li>Constancia de matrimonio eclesiástico de los padrinos</li>
+                                </ol>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Sacramento 2: Primera Comunión -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <article class="sacramento-card">
+                            <div class="sacramento-img-wrapper">
+                                <div class="sacramento-placeholder comunion">
+                                    <i class="bi bi-cup-hot-fill fs-1"></i>
+                                    <span>Primera Comunión</span>
+                                </div>
+                                <div class="sacramento-img-overlay">
+                                    <i class="bi bi-cup-hot-fill"></i>
+                                </div>
+                            </div>
+                            <div class="sacramento-body">
+                                <h4>Primera Comunión</h4>
+                                <p>
+                                    Los niños reciben por primera vez el Cuerpo y la Sangre
+                                    de Cristo, culminando su preparación catequística.
+                                </p>
+                                <h6 class="mt-3 mb-2">Requisitos:</h6>
+                                <ol class="sacramento-requisitos">
+                                    <li>Partida de bautismo del niño(a)</li>
+                                    <li>Dos años de catequesis aprobados</li>
+                                    <li>DNI del niño(a) y del apoderado</li>
+                                    <li>Fotografía tamaño carnet</li>
+                                </ol>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Sacramento 3: Confirmación -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <article class="sacramento-card">
+                            <div class="sacramento-img-wrapper">
+                                <div class="sacramento-placeholder">
+                                    <i class="bi bi-fire fs-1"></i>
+                                    <span>Confirmación</span>
+                                </div>
+                                <div class="sacramento-img-overlay">
+                                    <i class="bi bi-fire"></i>
+                                </div>
+                            </div>
+                            <div class="sacramento-body">
+                                <h4>Confirmación</h4>
+                                <p>
+                                    El joven confirma su fe y recibe la plenitud del
+                                    Espíritu Santo, fortaleciéndose como testigo de Cristo.
+                                </p>
+                                <h6 class="mt-3 mb-2">Requisitos:</h6>
+                                <ol class="sacramento-requisitos">
+                                    <li>Partida de bautismo y primera comunión</li>
+                                    <li>Dos años de catequesis de confirmación</li>
+                                    <li>Elegir un padrino/madrina confirmado(a)</li>
+                                    <li>Retiro espiritual obligatorio</li>
+                                </ol>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Sacramento 4: Matrimonio -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <article class="sacramento-card">
+                            <div class="sacramento-img-wrapper">
+                                <div class="sacramento-placeholder matrimonio">
+                                    <i class="bi bi-suit-heart-fill fs-1"></i>
+                                    <span>Matrimonio</span>
+                                </div>
+                                <div class="sacramento-img-overlay">
+                                    <i class="bi bi-suit-heart-fill"></i>
+                                </div>
+                            </div>
+                            <div class="sacramento-body">
+                                <h4>Matrimonio</h4>
+                                <p>
+                                    Sacramento que une a los esposos ante Dios en un vínculo
+                                    de amor indisoluble y fiel.
+                                </p>
+                                <h6 class="mt-3 mb-2">Requisitos:</h6>
+                                <ul class="sacramento-requisitos">
+                                    <li>Partidas de bautismo y confirmación de ambos</li>
+                                    <li>Charlas prematrimoniales (6 sesiones)</li>
+                                    <li>Expediente matrimonial completo</li>
+                                    <li>Reservar fecha con 3 meses de anticipación</li>
+                                </ul>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Sacramento 5: Confesión -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <article class="sacramento-card">
+                            <div class="sacramento-img-wrapper">
+                                <div class="sacramento-placeholder confesion">
+                                    <i class="bi bi-chat-heart-fill fs-1"></i>
+                                    <span>Confesión</span>
+                                </div>
+                                <div class="sacramento-img-overlay">
+                                    <i class="bi bi-chat-heart-fill"></i>
+                                </div>
+                            </div>
+                            <div class="sacramento-body">
+                                <h4>Confesión</h4>
+                                <p>
+                                    Sacramento de la reconciliación donde el fiel recibe
+                                    el perdón de Dios por medio del sacerdote.
+                                </p>
+                                <h6 class="mt-3 mb-2">Horarios disponibles:</h6>
+                                <ul class="sacramento-requisitos">
+                                    <li>Jueves: 4:00 p.m. (antes de la misa)</li>
+                                    <li>Domingos: 9:00 a.m. (antes y durante la misa)</li>
+                                    <li>Previa cita para confesiones especiales</li>
+                                </ul>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Sacramento 6: Unción de los Enfermos -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <article class="sacramento-card">
+                            <div class="sacramento-img-wrapper">
+                                <div class="sacramento-placeholder uncion">
+                                    <i class="bi bi-hand-index-fill fs-1"></i>
+                                    <span>Unción</span>
+                                </div>
+                                <div class="sacramento-img-overlay">
+                                    <i class="bi bi-hand-index-fill"></i>
+                                </div>
+                            </div>
+                            <div class="sacramento-body">
+                                <h4>Unción de los Enfermos</h4>
+                                <p>
+                                    Sacramento que ofrece gracia y consuelo espiritual
+                                    a quienes atraviesan enfermedad grave o vejez.
+                                </p>
+                                <h6 class="mt-3 mb-2">Información:</h6>
+                                <ul class="sacramento-requisitos">
+                                    <li>Disponible previa coordinación con el párroco</li>
+                                    <li>Se realiza en la capilla o a domicilio</li>
+                                    <li>Llamar al teléfono parroquial para solicitar</li>
+                                </ul>
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer th:replace="~{fragments :: footer}"></footer>
+</body>
+</html>

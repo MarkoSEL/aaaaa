@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments :: head('Nosotros - Capilla María Maestra')}"></head>
+<body>
+    <header th:replace="~{fragments :: header}"></header>
+
+    <main style="margin-top: 76px;">
+        <!-- ================================================================
+             SECCIÓN 2 — Sobre Nosotros (DISEÑO ORIGINAL 1ER AVANCE)
+        ================================================================= -->
+        <section id="nosotros" class="section-padding">
+            <div class="container mt-5">
+
+                <!-- Encabezado de sección -->
+                <div class="row justify-content-center mb-5">
+                    <div class="col-lg-8 text-center">
+                        <span class="section-tag">Conócenos</span>
+                        <h2 class="section-title">Nuestra Historia y Misión</h2>
+                        <div class="section-divider mx-auto"></div>
+                    </div>
+                </div>
+
+                <!-- Contenido: texto + imagen -->
+                <div class="row align-items-center g-5">
+
+                    <!-- Columna de imagen -->
+                    <div class="col-lg-6 col-md-6 col-12">
+                        <div class="about-image-wrapper">
+                            <img th:src="@{/img/capilla-hero.png}"
+                                 alt="Fachada de la Capilla María Maestra de Reconciliación en Covima, La Molina"
+                                 class="img-fluid rounded-4 shadow-lg"
+                                 loading="lazy">
+                            <div class="about-image-badge">
+                                <span class="fw-bold fs-3">+30</span>
+                                <span class="small">años de fe</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Columna de texto -->
+                    <div class="col-lg-6 col-md-6 col-12">
+                        <h3 class="mb-3">Un Hogar Espiritual en La Molina</h3>
+                        <p>
+                            La <strong>Capilla María Maestra de la Reconciliación</strong> se encuentra
+                            ubicada en la esquina de la <em>Avenida Los Constructores</em> con el
+                            <em>Jirón Cueto Fernandini</em>, en la Urbanización Covima, distrito de
+                            La Molina, Lima.
+                        </p>
+                        <p>
+                            Desde su fundación, la capilla ha sido un punto de encuentro para la
+                            comunidad católica del sector, ofreciendo celebraciones eucarísticas,
+                            sacramentos y actividades pastorales que fortalecen la vida espiritual
+                            de cientos de familias.
+                        </p>
+
+                        <!-- Lista de valores -->
+                        <h4 class="mt-4 mb-3">Nuestros Pilares</h4>
+                        <ul class="pilares-list">
+                            <li>
+                                <i class="bi bi-heart-fill"></i>
+                                <strong>Caridad:</strong> Servicio al prójimo y apoyo a los más necesitados.
+                            </li>
+                            <li>
+                                <i class="bi bi-book-fill"></i>
+                                <strong>Evangelización:</strong> Formación en la fe y catequesis para todas las edades.
+                            </li>
+                            <li>
+                                <i class="bi bi-people-fill"></i>
+                                <strong>Comunidad:</strong> Integración y fraternidad entre los feligreses.
+                            </li>
+                            <li>
+                                <i class="bi bi-brightness-high-fill"></i>
+                                <strong>Esperanza:</strong> Iluminar la vida con la palabra de Dios.
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer th:replace="~{fragments :: footer}"></footer>
+</body>
+</html>

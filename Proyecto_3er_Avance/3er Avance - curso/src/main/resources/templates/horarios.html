@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments :: head('Horarios - Capilla María Maestra')}"></head>
+<body>
+    <header th:replace="~{fragments :: header}"></header>
+
+    <main style="margin-top: 76px;">
+        <!-- ================================================================
+             SECCIÓN 3 — Horarios de Misa y Actividades (DISEÑO ORIGINAL 1ER AVANCE)
+        ================================================================= -->
+        <section id="horarios" class="section-padding bg-section-alt">
+            <div class="container mt-5">
+
+                <!-- Encabezado de sección -->
+                <div class="row justify-content-center mb-5">
+                    <div class="col-lg-8 text-center">
+                        <span class="section-tag">Planifica tu visita</span>
+                        <h2 class="section-title">Horarios de Misa y Actividades</h2>
+                        <div class="section-divider mx-auto"></div>
+                        <p class="section-subtitle mt-3">
+                            Consulta nuestros horarios actualizados para las celebraciones
+                            eucarísticas y actividades parroquiales.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- Tabla principal de horarios -->
+                    <div class="col-lg-8 col-md-12">
+                        <div class="table-card">
+                            <h5 class="table-card-title">
+                                <i class="bi bi-calendar-week me-2"></i>Horario Semanal
+                            </h5>
+                            <div class="table-responsive">
+                                <table class="table table-custom" id="tablaHorarios">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">Día</th>
+                                            <th scope="col">Actividad</th>
+                                            <th scope="col">Horario</th>
+                                            <th scope="col">Ubicación</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><span class="day-badge">Lunes</span></td>
+                                            <td>Santa Misa</td>
+                                            <td>5:00 p.m.</td>
+                                            <td>Nave principal</td>
+                                        </tr>
+                                        <tr>
+                                            <td><span class="day-badge">Martes</span></td>
+                                            <td>Santa Misa</td>
+                                            <td>5:00 p.m.</td>
+                                            <td>Nave principal</td>
+                                        </tr>
+                                        <tr>
+                                            <td><span class="day-badge">Miércoles</span></td>
+                                            <td>Santa Misa</td>
+                                            <td>5:00 p.m.</td>
+                                            <td>Nave principal</td>
+                                        </tr>
+                                        <tr>
+                                            <td><span class="day-badge">Jueves</span></td>
+                                            <td>Santa Misa</td>
+                                            <td>5:00 p.m.</td>
+                                            <td>Nave principal</td>
+                                        </tr>
+                                        <tr>
+                                            <td><span class="day-badge">Jueves</span></td>
+                                            <td>Confesiones</td>
+                                            <td>4:00 p.m.</td>
+                                            <td>Confesionario</td>
+                                        </tr>
+                                        <tr>
+                                            <td><span class="day-badge">Jueves</span></td>
+                                            <td>Exposición del Santísimo</td>
+                                            <td>Antes de la Misa</td>
+                                            <td>Altar mayor</td>
+                                        </tr>
+                                        <tr>
+                                            <td><span class="day-badge">Viernes</span></td>
+                                            <td>Santa Misa</td>
+                                            <td>5:00 p.m.</td>
+                                            <td>Nave principal</td>
+                                        </tr>
+                                        <tr>
+                                            <td><span class="day-badge">Sábado</span></td>
+                                            <td>Santa Misa</td>
+                                            <td>5:00 p.m.</td>
+                                            <td>Nave principal</td>
+                                        </tr>
+                                        <tr class="table-highlight">
+                                            <td><span class="day-badge domingo">Domingo</span></td>
+                                            <td>Santa Misa (1ra)</td>
+                                            <td>10:00 a.m.</td>
+                                            <td>Nave principal</td>
+                                        </tr>
+                                        <tr class="table-highlight">
+                                            <td><span class="day-badge domingo">Domingo</span></td>
+                                            <td>Santa Misa (2da)</td>
+                                            <td>5:00 p.m.</td>
+                                            <td>Nave principal</td>
+                                        </tr>
+                                        <tr class="table-highlight">
+                                            <td><span class="day-badge domingo">Domingo</span></td>
+                                            <td>Confesiones</td>
+                                            <td>9:30 a.m. (antes y durante la Misa)</td>
+                                            <td>Confesionario</td>
+                                        </tr>
+                                        <tr class="table-highlight">
+                                            <td><span class="day-badge domingo">Domingo</span></td>
+                                            <td>Primera Comunión</td>
+                                            <td>9:00 a.m. – 12:00 p.m.</td>
+                                            <td>Salón parroquial</td>
+                                        </tr>
+                                        <tr class="table-highlight">
+                                            <td><span class="day-badge domingo">Domingo</span></td>
+                                            <td>Catequesis Confirmación</td>
+                                            <td>3:00 p.m. – 5:00 p.m.</td>
+                                            <td>Salón parroquial</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tarjetas laterales de información rápida -->
+                    <div class="col-lg-4 col-md-12">
+                        <div class="info-card mb-4">
+                            <div class="info-card-icon">
+                                <i class="bi bi-telephone-fill"></i>
+                            </div>
+                            <h5>Contacto Rápido</h5>
+                            <p class="mb-1">
+                                <i class="bi bi-phone me-1"></i>
+                                <a href="tel:+51944944008">944 944 008</a>
+                            </p>
+                            <p>
+                                <i class="bi bi-phone me-1"></i>
+                                <a href="tel:+51993187405">993 187 405</a>
+                            </p>
+                        </div>
+
+                        <div class="info-card mb-4">
+                            <div class="info-card-icon">
+                                <i class="bi bi-geo-alt-fill"></i>
+                            </div>
+                            <h5>Dirección</h5>
+                            <p>
+                                Av. Los Constructores esq. Jr. Cueto Fernandini,
+                                Urb. Covima, La Molina, Lima
+                            </p>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <i class="bi bi-info-circle-fill"></i>
+                            </div>
+                            <h5>Nota Importante</h5>
+                            <p class="mb-0">
+                                Los horarios pueden variarse en fechas especiales
+                                (Semana Santa, Navidad, fiestas patronales).
+                                Confirme llamando a la oficina parroquial.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer th:replace="~{fragments :: footer}"></footer>
+</body>
+</html>

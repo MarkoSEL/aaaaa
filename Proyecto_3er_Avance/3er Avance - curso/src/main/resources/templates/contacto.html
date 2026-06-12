@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments :: head('Contacto - Capilla María Maestra')}"></head>
+<body>
+    <header th:replace="~{fragments :: header}"></header>
+
+    <main style="margin-top: 76px;">
+        <!-- ================================================================
+             SECCIÓN 6 — Formulario de Contacto (DISEÑO ORIGINAL 1ER AVANCE)
+        ================================================================= -->
+        <section id="contacto" class="section-padding">
+            <div class="container mt-5">
+                
+                <!-- Encabezado de sección -->
+                <div class="row justify-content-center mb-5">
+                    <div class="col-lg-8 text-center">
+                        <span class="section-tag">Escríbenos</span>
+                        <h2 class="section-title">Contacto e Inscripción</h2>
+                        <div class="section-divider mx-auto"></div>
+                        <p class="section-subtitle mt-3">
+                            ¿Necesitas información sobre un sacramento, deseas inscribirte en
+                            catequesis o tienes alguna consulta? Llena el formulario y te
+                            responderemos a la brevedad.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row g-5">
+                    
+                    <!-- Formulario -->
+                    <div class="col-lg-7 col-md-12">
+                        <div class="form-card">
+                            <form id="formContacto" novalidate>
+
+                                <!-- Fila 1: Nombres y Apellidos -->
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="inputNombres" class="form-label">
+                                            Nombres <span class="text-danger">*</span>
+                                        </label>
+                                        <input type="text"
+                                               class="form-control"
+                                               id="inputNombres"
+                                               placeholder="Ej. María Elena"
+                                               required>
+                                        <div class="invalid-feedback">
+                                            Por favor, ingresa tus nombres.
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="inputApellidos" class="form-label">
+                                            Apellidos <span class="text-danger">*</span>
+                                        </label>
+                                        <input type="text"
+                                               class="form-control"
+                                               id="inputApellidos"
+                                               placeholder="Ej. Rodríguez Pérez"
+                                               required>
+                                        <div class="invalid-feedback">
+                                            Por favor, ingresa tus apellidos.
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Fila 2: Correo y Teléfono -->
+                                <div class="row g-3 mt-1">
+                                    <div class="col-md-6">
+                                        <label for="inputCorreo" class="form-label">
+                                            Correo electrónico <span class="text-danger">*</span>
+                                        </label>
+                                        <input type="email"
+                                               class="form-control"
+                                               id="inputCorreo"
+                                               placeholder="correo@ejemplo.com"
+                                               required>
+                                        <div class="invalid-feedback">
+                                            Ingresa un correo válido.
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="inputTelefono" class="form-label">
+                                            Teléfono
+                                        </label>
+                                        <input type="tel"
+                                               class="form-control"
+                                               id="inputTelefono"
+                                               placeholder="Ej. 987 654 321">
+                                    </div>
+                                </div>
+
+                                <!-- Fila 3: Motivo de consulta -->
+                                <div class="row g-3 mt-1">
+                                    <div class="col-12">
+                                        <label for="selectMotivo" class="form-label">
+                                            Motivo de consulta <span class="text-danger">*</span>
+                                        </label>
+                                        <select class="form-select" id="selectMotivo" required>
+                                            <option value="" selected disabled>Selecciona una opción...</option>
+                                            <option value="bautismo">Inscripción a Bautismo</option>
+                                            <option value="comunion">Inscripción a Primera Comunión</option>
+                                            <option value="confirmacion">Inscripción a Confirmación</option>
+                                            <option value="matrimonio">Consulta sobre Matrimonio</option>
+                                            <option value="catequesis">Inscripción a Catequesis</option>
+                                            <option value="horarios">Consulta de Horarios</option>
+                                            <option value="otro">Otro motivo</option>
+                                        </select>
+                                        <div class="invalid-feedback">
+                                            Selecciona un motivo de consulta.
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Fila 4: Mensaje -->
+                                <div class="row g-3 mt-1">
+                                    <div class="col-12">
+                                        <label for="textMensaje" class="form-label">
+                                            Mensaje <span class="text-danger">*</span>
+                                        </label>
+                                        <textarea class="form-control"
+                                                  id="textMensaje"
+                                                  rows="4"
+                                                  placeholder="Escribe tu consulta o mensaje aquí..."
+                                                  required></textarea>
+                                        <div class="invalid-feedback">
+                                            Por favor, escribe un mensaje.
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Checkbox de aceptación -->
+                                <div class="row mt-3">
+                                    <div class="col-12">
+                                        <div class="form-check">
+                                            <input class="form-check-input"
+                                                   type="checkbox"
+                                                   id="checkAcepto"
+                                                   required>
+                                            <label class="form-check-label" for="checkAcepto">
+                                                Acepto que mis datos sean utilizados para responder
+                                                mi consulta. <span class="text-danger">*</span>
+                                            </label>
+                                            <div class="invalid-feedback">
+                                                Debes aceptar los términos para enviar el formulario.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Botón de envío DORADO -->
+                                <div class="row mt-4">
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-primary-custom btn-lg w-100" id="btnEnviar">
+                                            <i class="bi bi-send-fill me-2"></i>Enviar Mensaje
+                                        </button>
+                                    </div>
+                                </div>
+
+                            </form>
+
+                            <!-- Mensaje de éxito (oculto por defecto) -->
+                            <div id="mensajeExito" class="alert alert-success mt-4 d-none" role="alert">
+                                <i class="bi bi-check-circle-fill me-2"></i>
+                                <strong>¡Mensaje enviado!</strong> Nos pondremos en contacto contigo pronto. Dios te bendiga.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Información lateral de contacto -->
+                    <div class="col-lg-5 col-md-12">
+                        
+                        <!-- Tarjeta de Horarios -->
+                        <div class="contacto-info-card mb-4">
+                            <h5><i class="bi bi-clock-fill me-2" style="color: var(--color-primary);"></i>Horarios de Atención</h5>
+                            <p>Oficina Parroquial:</p>
+                            <ul>
+                                <li>Martes: 5:00 p.m. – 7:30 p.m.</li>
+                                <li>Sábados: 9:00 a.m. – 12:00 p.m.</li>
+                                <li>Domingos: 9:00 a.m. – 12:00 p.m.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Tarjeta de Teléfonos -->
+                        <div class="contacto-info-card mb-4">
+                            <h5><i class="bi bi-telephone-fill me-2" style="color: var(--color-primary);"></i>Teléfonos</h5>
+                            <p>
+                                <a href="tel:+51944944008" class="contacto-link">
+                                    <i class="bi bi-phone me-1"></i>944 944 008
+                                </a>
+                            </p>
+                            <p>
+                                <a href="tel:+51993187405" class="contacto-link">
+                                    <i class="bi bi-phone me-1"></i>993 187 405
+                                </a>
+                            </p>
+                        </div>
+
+                        <!-- Tarjeta de Redes Sociales -->
+                        <div class="contacto-info-card">
+                            <h5><i class="bi bi-share-fill me-2" style="color: var(--color-primary);"></i>Redes Sociales</h5>
+                            <div class="social-links mt-3">
+                                <a href="#" class="social-btn" aria-label="Facebook de la Capilla">
+                                    <i class="bi bi-facebook"></i>
+                                </a>
+                                <a href="#" class="social-btn" aria-label="Instagram de la Capilla">
+                                    <i class="bi bi-instagram"></i>
+                                </a>
+                                <a href="#" class="social-btn" aria-label="YouTube de la Capilla">
+                                    <i class="bi bi-youtube"></i>
+                                </a>
+                                <a href="#" class="social-btn" aria-label="WhatsApp de la Capilla">
+                                    <i class="bi bi-whatsapp"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer th:replace="~{fragments :: footer}"></footer>
+</body>
+</html>
